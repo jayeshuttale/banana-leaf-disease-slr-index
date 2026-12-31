@@ -1,0 +1,28 @@
+{
+  "review_title": "Deep Learning-Based Banana Leaf Disease Detection, Explainable Diagnosis and Agronomic Recommendation Systems: A Systematic Review (2020-2026)",
+  "last_search_date": "2026-12-23",
+  "sources": [
+    "OpenAlex API",
+    "arXiv OAI",
+    "Google Scholar (metadata cross-check)"
+  ],
+  "boolean_queries_count": 23,
+  "prisma_counts": {
+    "identified_open_access_links": 130,
+    "not_retrievable_pre_download": 38,
+    "valid_pdfs_screened": 92,
+    "excluded_after_screening": 37,
+    "core_pool_audited": 55,
+    "duplicate_preprints_removed": 1,
+    "removed_duplicate": "Sanga et al. (2020), arXiv:2004.03718 (preprint of ETASR 10.48084/etasr.3452)",
+    "final_included_studies": 54,
+    "background_systematic_review": "Prasetyo & Utami (2024), Telematika, doi:10.35671/telematika.v17i2.2809"
+  },
+  "doi_audit_summary": {
+    "total_references": 55,
+    "crossref_200_ok": 43,
+    "doi_org_redirects_200": 5,
+    "zenodo_bot_protected_valid": 3,
+    "no_doi_registered": 4
+  }
+}
